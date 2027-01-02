@@ -14,7 +14,6 @@
 
 ## 📬 找到我
 
-- Instagram：[@nxy8911](https://www.instagram.com/nxy8911)
-- X：[@864296456](https://x.com/864296456)
+- X：[@young_ai_diary](https://x.com/young_ai_diary)
 
 > 慢慢来，比较快。✨
